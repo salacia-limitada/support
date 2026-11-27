@@ -1,0 +1,28 @@
+/* SALACIA portal identity. This text/initial treatment is not a supplied corporate logo. */
+:root {
+  --sk-group-ink-navy: #12313b;
+  --sk-group-skunk-blue: #176b63;
+  --sk-group-signal-orange: #a97a36;
+  --sk-group-off-white: #f1f7f5;
+  --sk-group-steel-gray: #d3e1dc;
+  --sk-text: #17343b;
+  --sk-muted: #52676c;
+  --sk-layer: #f7faf9;
+  --sk-border: #d9e3df;
+  --sk-focus: #176b63;
+}
+.topbar { border-top: 3px solid var(--sk-group-skunk-blue); }
+.brand-symbol { border: 0; background: var(--sk-group-off-white); }
+.identity strong { font-size: 17px; letter-spacing: .035em; }
+.identity small { display: block; letter-spacing: .12em; text-transform: uppercase; margin-top: 5px; }
+.button:hover:not(:disabled) { background: #214b55; }
+.button.secondary:hover:not(:disabled) { background: var(--sk-group-off-white); }
+dialog::backdrop { background: #12313b88; }
+@media (max-width: 650px) {
+  .identity strong { font-size: 13px; letter-spacing: .02em; }
+  .identity small { font-size: 8px; }
+  .topbar { gap: 10px; }
+  .topbar-right { flex-shrink: 0; }
+  .brand-symbol { width: 34px; height: 38px; flex-shrink: 0; }
+  .brand-symbol img { width: 30px; height: 30px; }
+}

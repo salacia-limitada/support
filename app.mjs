@@ -1,5 +1,5 @@
 import {STATUSES,MAX_BYTES,parseWorkspace,validateWorkspace,updateStatus,actionsCSV,workspaceStats,safeWorkbookUrl,nextAction} from './core.mjs';
-const $=id=>document.getElementById(id), KEY='sage-support.workspace.v1';
+const $=id=>document.getElementById(id), KEY='salacia-limitada.support.workspace.v1';
 let workspace=null,remember=false,importedAt='',editing=null,lastActor='';
 function el(tag,className,text){const e=document.createElement(tag);if(className)e.className=className;if(text!=null)e.textContent=String(text);return e;}
 function notify(message,error=false){const n=$('notice');n.textContent=message;n.classList.toggle('error',error);n.hidden=false;}

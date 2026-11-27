@@ -1,10 +1,10 @@
-# Sage support workspace
+# SALACIA LIMITADA support portal
 
-A responsive support workboard for Skunkworks and Manhattan Computers, built with the official Skunkworks design tokens and master mark.
+A support portal branded for SALACIA LIMITADA, forked from the Skunkworks and Manhattan Computers Sage support workspace.
 
 ## Open the workspace
 
-Visit [Sage support workspace](https://manhattan-computers.github.io/sage-support/), choose **Open private case**, and select the private JSON supplied with the assessment. No customer case is bundled with this public site.
+Visit [SALACIA LIMITADA support portal](https://salacia-limitada.github.io/support/), choose **Open private case**, and select an authorized private case JSON from your controlled storage. No customer case, financial record, credential or backup is bundled with this public site.
 
 The interface provides action filters, owners and targets, dependency gates, milestones, a dated workline, evidence confidence, risks, optional assessment budget, JSON export, a spreadsheet compatible action CSV and a printable status report.
 
@@ -26,10 +26,12 @@ The next integration should use an authenticated Microsoft backend with per-case
 - User-supplied data is rendered as text, never as HTML. Imports validate structure, size, references and dependency cycles. Invalid imports leave the existing case intact.
 - CSV exports prefix spreadsheet formula characters. Exported files remain confidential.
 - The workline records changes through the interface, but imported files can be edited outside it. This is not a tamper resistant audit system.
+- Keep case JSON, exports, screenshots, database files, backups and certificates outside the checkout. Extended `.gitignore` rules help avoid accidental staging, but are not an access-control boundary and can be overridden. Review every staged file before pushing. Do not force-add confidential files.
+- The public page opens without a case. Imported JSON is read locally with the browser File API; it is not uploaded to GitHub. Never commit an actual case as a demo or test fixture.
 
 ## Development and deployment
 
-No build or dependency installation is required. Serve this directory with a static HTTP server. The existing GitHub Pages configuration deploys the main branch root; `.nojekyll` preserves the static module files. This repository adds no competing Pages deployment workflow.
+No build or dependency installation is required. Serve this directory with a static HTTP server. GitHub Pages publishes the `main` branch root at `https://salacia-limitada.github.io/support/`; `.nojekyll` preserves the static module files. No custom domain or separate deployment workflow is required.
 
 Run the validation suite with a current Node runtime:
 
@@ -41,4 +43,6 @@ See [the workspace schema](WORKSPACE_SCHEMA.md) for private JSON structure. Keep
 
 ## Brand provenance
 
-`brand-tokens.css` is copied from [Skunkworks brand tokens](https://github.com/skunkworks-africa/brand/blob/main/tokens.css). `logo-black.svg` is the exact [official black master mark](https://github.com/skunkworks-africa/www/blob/main/assets/logo-black.svg), used according to the [logo guidelines](https://brand.skunkworks.africa/logos/). The mark is not stretched, recoloured or redrawn.
+`salacia-brand.css` applies the portal's navy-and-teal palette, and `salacia-mark.svg` is a simple S initial made for this portal. These are a portal-specific treatment, not a representation that an official SALACIA logo or brand guide was supplied. SALACIA LIMITADA is the primary identity; the footer credits the original portal providers.
+
+The underlying `brand-tokens.css` and retained `logo-black.svg` come from the original Skunkworks workspace. The original MIT license and copyright notice are retained. The Skunkworks logo is not used as SALACIA's identity.
